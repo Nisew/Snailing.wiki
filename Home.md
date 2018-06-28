@@ -1,4 +1,4 @@
-# Snailing Home
+# Snailing
 
 Another day in the woods, snailing around a lake, roam a snail, unaware of the danger, coming from a waste outlet of a nearby nuclear power plant, it gets soaked of the radioactive liquid...
 
