@@ -1,6 +1,16 @@
+### Controls:
+
+Action | Mouse | Keyboard |
+------ | ----------- | -------------- |
+Movement | | W, A, S, D / arrows|
+Puke | Left Click |  |
+Drink | Right Click |  |
+Jump from wall |  | Space |
+Pause |  | Esc |
+
 ## Moving
 
-By pressing A D or left arrow and right arrow, you are capable to move left and right, when the snail encounters a wall, it "snail" into it, moving now with W S or up arrow and down arrow, being able to press SPACE to jump off the wall to the ground.
+You are capable to move left and right, when the snail encounters a wall, it "snail" into it, moving now with W S or up arrow and down arrow, being able to press SPACE to jump off the wall to the ground.
 
 ![](https://github.com/Nisew/Snailing/blob/master/Media/Snailing.gif)
 
@@ -40,7 +50,7 @@ You can puke on enemy flies to kill them and drink them.
 
 ## Drink
 
-Pressing right click, the snail drink whatever liquid lays in front of it, charging his puke to puke it later on, disgusting.
+The snail drink whatever liquid lays in front of it, charging his puke to puke it later on, disgusting.
 
 ![](https://github.com/Nisew/Snailing/blob/master/Media/Drink.gif)
 
