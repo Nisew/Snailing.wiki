@@ -8,7 +8,7 @@ By pressing A D or left arrow and right arrow, you are capable to move left and 
 
 By mantaining left click, the snail charge the puke and aims for the desired direction, being marked by dots on the screen.
 
-![](https://github.com/Nisew/Snailing/blob/master/Media/Puking.png)
+![alt-text](https://github.com/Nisew/Snailing/blob/master/Media/Spit.gif)
 
 ## Drink
 
