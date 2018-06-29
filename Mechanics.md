@@ -21,4 +21,4 @@ Pressing right click, the snail drink whatever liquid lays in front of it, charg
 
 Jumping in RED mushrooms makes the snail bounce into the air!
 
-![](https://github.com/Nisew/Snailing/blob/master/Media/Jumping.png)
+![](https://github.com/Nisew/Snailing/blob/master/Media/RedShroom.gif)
